@@ -1,6 +1,6 @@
-# Div PHP Enum
+# Divengine PHP Enum
 
-Div PHP Enum is a small class-based enum pattern for PHP. It predates PHP 8.1
+Divengine PHP Enum is a small class-based enum pattern for PHP. It predates PHP 8.1
 native enums and is not a replacement for them. Use it when you need class
 hierarchies, polymorphic behavior, or compatibility with older PHP versions.
 

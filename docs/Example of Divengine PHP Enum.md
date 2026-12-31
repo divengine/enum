@@ -1,4 +1,4 @@
-# Example of Div PHP Enum
+# Example of Divengine PHP Enum
 
 This example shows a small taxonomy and how to type hint groups of values.
 
