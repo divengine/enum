@@ -1,6 +1,6 @@
-# Div PHP Enum
+# Divengine PHP Enum
 
-Div PHP Enum provides a minimal class-based enum pattern for PHP. It was
+Divengine PHP Enum provides a minimal class-based enum pattern for PHP. It was
 created before PHP 8.1 introduced native enums, and it focuses on inheritance
 and behavior rather than language-level enum features.
 

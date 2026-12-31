@@ -1,7 +1,7 @@
 {
   "name": "divengine/enum",
   "license": "GPL-3.0-or-later",
-  "description": "Div PHP Enum Solution",
+  "description": "Divengine PHP Enum Solution",
   "keywords": [
     "php language",
     "enums"
