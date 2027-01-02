@@ -1,3 +1,6 @@
 .idea/*
 test/*
 doc/*
+vendor/
+composer.lock
+.phpunit.result.cache

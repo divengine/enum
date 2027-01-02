@@ -20,7 +20,7 @@ namespace divengine;
  *
  * @package divengine/enum
  * @author  Rafa Rodriguez @rafageist [https://rafageist.github.io]
- * @version 1.0.2
+ * @version 1.0.3
  *
  * @link    https://divengine.com/enum
  * @link    https://github.com/divengine/enum
@@ -30,7 +30,7 @@ namespace divengine;
 abstract class enum
 {
     /** @var string */
-    static private $__version = '1.0.2';
+    static private $__version = '1.0.3';
 
     /** @var mixed */
     public $value;
@@ -55,9 +55,9 @@ abstract class enum
     }
 
     /**
-     * Value of the instance
+     * Value of the instance: $value, or the class name when $value is null
      *
-     * @return string
+     * @return mixed
      */
     public function getValue()
     {
@@ -72,9 +72,17 @@ abstract class enum
     /** Convert to string
      *
      * @return string
+     * @throws \UnexpectedValueException when the value cannot be a string (an array, an object without __toString)
      */
     public function __toString()
     {
-        return (string)$this->getValue();
+        $value = $this->getValue();
+
+        if (is_scalar($value) || $value === null
+            || (is_object($value) && method_exists($value, '__toString'))) {
+            return (string)$value;
+        }
+
+        throw new \UnexpectedValueException(static::class . ' has a value that cannot be a string');
     }
 }
