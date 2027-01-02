@@ -13,7 +13,7 @@ hierarchies, polymorphic behavior, or compatibility with older PHP versions.
 
 ## Requirements
 
-- PHP 5.0 or higher
+- PHP 5.5 or higher (the class uses `static::class`)
 
 ## Installation
 
@@ -73,6 +73,20 @@ adapters, but not provided by this library.
 ## Docs
 
 See `docs/README.md` for guides and FAQ.
+
+## Development
+
+Pull requests to `master` run the unit tests (PHPUnit) and PHPStan (level 9) in GitHub Actions; both must pass to merge.
+
+```bash
+composer install
+vendor/bin/phpunit
+vendor/bin/phpstan analyse -c phpstan.neon
+```
+
+## Releases
+
+A release is a pull request that sets the new `version` in `composer.json` (and `enum::$__version`) and adds its release note, `releases/v<version>.md`. When it is merged into `master`, GitHub Actions publishes the GitHub release `v<version>` with that note and the source archive. See [releases](releases/README.md).
 
 ## License
 

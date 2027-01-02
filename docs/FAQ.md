@@ -33,4 +33,4 @@ Not directly. You can create adapter classes or map native enum `name` or
 
 ## What PHP versions are supported?
 
-The package requires PHP 5.0 or higher.
+The package requires PHP 5.5 or higher: it uses `static::class`.
